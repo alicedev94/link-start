@@ -1,9 +1,15 @@
 {
-  "buildCommand": "echo 'Static site'",
-  "outputDirectory": "src/templates/fresh-ddd/website",
-  "framework": "static",
+  "version": 2,
+  "builds": [
+    {
+      "src": "src/templates/fresh-ddd/website/**",
+      "use": "@vercel/static"
+    }
+  ],
   "routes": [
-    { "handle": "filesystem" },
-    { "src": "/(.*)", "dest": "/index.html" }
+    {
+      "src": "/(.*)",
+      "dest": "/src/templates/fresh-ddd/website/$1"
+    }
   ]
 }
