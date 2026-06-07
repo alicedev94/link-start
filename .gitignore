@@ -32,3 +32,5 @@ coverage/
 # Database
 database/*.db
 database/*.db-journal
+
+.vercel
