@@ -1,0 +1,34 @@
+# Deno
+deno.lock
+*.db
+*.log
+
+# Node (fallback for npm packages)
+node_modules/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Build
+dist/
+output/
+link-start
+
+# Test
+coverage/
+
+# Database
+database/*.db
+database/*.db-journal
